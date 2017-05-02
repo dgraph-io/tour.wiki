@@ -15,6 +15,7 @@ The above command will serve HTML on localhost and watch/rebuild.
 * Simply run `hugo new [section name]/[number].md` and build hugo
 * Populate `prev` and `next` on the frontmatter.
 * For every `*.md`, create `*.txt` to hold the query snippet.
+* Assign weight to each `.md` file. Pages with lower weights show up first in the table of contents.
 
 **See `/content/sample`**
 
