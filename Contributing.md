@@ -45,3 +45,13 @@ The above command will serve HTML on localhost and watch/rebuild.
   * A section is the topmost directories under `/content`.
   * This step is necessary to give weights to the sections, so that we can order them in table of contents.
   * Section with lower weight shows up first in the table of contents.
+
+For each menu, provide a description that will be shown in the index page. The descriptions go under `[params.menudesc]` in `config.toml`:
+
+```
+[params]
+  [params.menudesc]
+    intro = "Learn the concept of graph database. Set up and run Dgraph for this tutorial."
+    basic = "Learn the rich and descriptive ways to query data from Dgraph."
+    ...
+```
